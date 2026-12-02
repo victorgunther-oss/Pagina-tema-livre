@@ -1,7 +1,3 @@
-
-script.js — Lógica e Validação da Calculadora de PV (D&D 5e)
-
-
 document.addEventListener("DOMContentLoaded", function () {
   const formCalculadora = document.getElementById("form-calculadora");
   const painelResultado = document.getElementById("painel-resultado");
