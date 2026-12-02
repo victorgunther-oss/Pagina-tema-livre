@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portal D&amp;D 5e — Calculadora de Pontos de Vida</title>
+  <meta name="description" content="Aprenda sobre Dungeons &amp; Dragons 5ª Edição e calcule os Pontos de Vida (PV) do seu personagem de forma rápida e precisa.">
+  
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <a href="#conteudo-principal" class="sr-only">Pular para o conteúdo</a>
+
+  <header>
+    <h1>Portal Dungeons &amp; Dragons 5ª Edição</h1>
+    <p>O seu guia prático para aventuras no maior RPG do mundo</p>
+  </header>
+
+  <main id="conteudo-principal">
+
+    <section>
+      <h2>Sobre o Dungeons &amp; Dragons 5e</h2>
+      <p>
+        O <strong>Dungeons &amp; Dragons 5ª Edição</strong> é um jogo de interpretação de papéis (RPG) focado em narrativa colaborativa. Cada jogador constrói seu herói combinando uma <em>Raça</em> e uma <em>Classe</em>.
+      </p>
+
+      <h3>Passos para Criar seu Herói</h3>
+      <ol>
+        <li>Escolher a Raça do personagem (como Elfo, Anão ou Humano).</li>
+        <li>Selecionar a Classe de aventureiro (como Guerreiro, Mago ou Clérigo).</li>
+        <li>Definir os valores de Atributos (Força, Destreza, Constituição, etc.).</li>
+        <li>Calcular os Pontos de Vida (PV) iniciais.</li>
+      </ol>
+
+      <h3>Regras Principais em Destaque</h3>
+      <ul>
+        <li><strong>Dado D20:</strong> Utilizado para resolver testes de habilidade, ataques e salvaguardas.</li>
+        <li><strong>Modificador de Constituição:</strong> Valor do atributo que afeta diretamente os Pontos de Vida do herói.</li>
+        <li><strong>Dado de Vida (DV):</strong> Determinado pela classe escolhida (d6, d8, d10 ou d12).</li>
+      </ul>
+
+      <figure>
+        <img src="img/mesa-rpg-dnd.jpg" alt="Mesa de jogo de RPG de mesa contendo dados de vinte lados, fichas de personagem e miniaturas" width="600" height="350">
+        <figcaption>Sessão presencial com dados D20 e fichas de personagens de D&amp;D 5e.</figcaption>
+      </figure>
+    </section>
+
+    <section>
+      <h2>Calculadora de Pontos de Vida (PV) do Personagem</h2>
+      <p>
+        Preencha os campos abaixo para calcular a quantidade estimada de <strong>Pontos de Vida máximos</strong> do seu herói com base no Nível, Constituição e Dado de Vida da Classe:
+      </p>
+
+      <form id="form-calculadora" action="#" method="post">
+        <fieldset>
+          <legend>Parâmetros do Personagem</legend>
+
+          <p>
+            <label for="nivel">Nível do Personagem (1 a 20):</label>
+            <input type="number" id="nivel" name="nivel" min="1" max="20" required placeholder="Ex: 5">
+          </p>
+
+          <p>
+            <label for="constituicao">Modificador de Constituição (-5 a +10):</label>
+            <input type="number" id="constituicao" name="constituicao" min="-5" max="10" required placeholder="Ex: 3">
+          </p>
+
+          <p>
+            <label for="dado_vida">Dado de Vida da Classe:</label>
+            <select id="dado_vida" name="dado_vida" required>
+              <option value="">-- Selecione a Classe --</option>
+              <option value="6">Mago / Feiticeiro (d6)</option>
+              <option value="8">Bardo / Clérigo / Druida / Ladino / Monge / Bruxo / Artífice (d8)</option>
+              <option value="10">Guerreiro / Paladino / Patrulheiro (d10)</option>
+              <option value="12">Bárbaro (d12)</option>
+            </select>
+          </p>
+        </fieldset>
+
+        <p>
+          <button type="submit">Calcular PV Total</button>
+          <button type="reset">Limpar Campos</button>
+        </p>
+      </form>
+
+      <div id="painel-resultado" aria-live="polite"></div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Desenvolvido por Victor Martins Günther — Turma DS25 M3 2025</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
